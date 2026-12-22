@@ -1,7 +1,7 @@
 import React from 'react';
 import PageShell from '../components/PageShell';
 
-const portraitImg = new URL('../assets/images/page_02_img_01.png', import.meta.url).href;
+const portraitImg = new URL('../assets/images/selva.png', import.meta.url).href;
 
 export default function Introduction() {
   return (
